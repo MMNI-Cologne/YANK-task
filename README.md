@@ -43,7 +43,7 @@ python MRI_Yank_Task.py
  
 If you use this task, please cite:
  
-> _[Add full citation once the manuscript is published, including authors, journal, year, and DOI.]_
+> Lubomierski, R., Dzialas, V., Zaalouki, S., & van Eimeren, T. (2026). YANK: An adaptive fMRI paradigm of direction-specific, time-critical grip-force transitions. Brain Research Bulletin, 246, 112171. https://doi.org/10.1016/j.brainresbull.2026.112171
  
 ## Authors
  
